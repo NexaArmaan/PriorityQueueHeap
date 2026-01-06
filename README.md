@@ -20,5 +20,5 @@ The program expects pairs of lines in stores.txt:
 1. Owner name  
 2. Sales number  
 
-Author
+# Author
 Armaan Arora
